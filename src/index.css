@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  background: #050816;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at top left, rgba(20, 184, 166, 0.14), transparent 28%),
+    radial-gradient(circle at top right, rgba(59, 130, 246, 0.1), transparent 24%),
+    linear-gradient(180deg, #050816 0%, #050816 55%, #070b18 100%);
+  color: #e2e8f0;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(20, 184, 166, 0.28);
+  color: #f8fafc;
+}
+
+.glass-panel {
+  background: rgba(10, 16, 32, 0.74);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  backdrop-filter: blur(24px);
+}
+
+.soft-shadow {
+  box-shadow: 0 24px 90px rgba(2, 6, 23, 0.56);
+}
+
+.message-markdown p {
+  margin: 0;
+}
+
+.message-markdown p + p {
+  margin-top: 0.75rem;
+}
+
+.message-markdown ul,
+.message-markdown ol {
+  margin: 0.75rem 0;
+  padding-left: 1.25rem;
+}
+
+.message-markdown li + li {
+  margin-top: 0.35rem;
+}
+
+.message-markdown a {
+  color: #5eead4;
+  text-decoration: none;
+}
+
+.message-markdown a:hover {
+  text-decoration: underline;
+}
+
+.message-markdown blockquote {
+  margin: 0.75rem 0;
+  padding-left: 1rem;
+  border-left: 2px solid rgba(94, 234, 212, 0.35);
+  color: #cbd5e1;
+}
+
+.message-markdown code {
+  padding: 0.15rem 0.35rem;
+  border-radius: 0.35rem;
+  background: rgba(15, 23, 42, 0.8);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.9em;
+}
+
+.message-markdown pre {
+  overflow-x: auto;
+  margin: 0.85rem 0;
+  padding: 0.95rem 1rem;
+  border-radius: 0.95rem;
+  background: rgba(2, 6, 23, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.message-markdown pre code {
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+}
+
+.message-markdown h1,
+.message-markdown h2,
+.message-markdown h3 {
+  margin: 1rem 0 0.45rem;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.message-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75rem 0;
+}
+
+.message-markdown th,
+.message-markdown td {
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  padding: 0.45rem 0.6rem;
+  text-align: left;
+}
+
+.message-markdown th {
+  background: rgba(15, 23, 42, 0.6);
+}
